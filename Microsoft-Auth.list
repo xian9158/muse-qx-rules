@@ -5,35 +5,35 @@
 # 放在 [filter_local] 里，或在 QX 里引用订阅
 
 # --- 域名（登录/验证，Authenticator 主要走这些）---
-DOMAIN-SUFFIX,login.microsoftonline.com,proxy
-DOMAIN-SUFFIX,login.live.com,proxy
-DOMAIN-SUFFIX,login.microsoft.com,proxy
-DOMAIN-SUFFIX,microsoftonline.com,proxy
-DOMAIN-SUFFIX,account.microsoft.com,proxy
-DOMAIN-SUFFIX,account.live.com,proxy
-DOMAIN-SUFFIX,outlook.office365.com,proxy
-DOMAIN-SUFFIX,office.com,proxy
-DOMAIN-SUFFIX,microsoft.com,proxy
-DOMAIN-SUFFIX,windows.net,proxy
-DOMAIN-SUFFIX,azure.com,proxy
-DOMAIN-SUFFIX,office365.com,proxy
-DOMAIN-SUFFIX,sharepoint.com,proxy
-DOMAIN-SUFFIX,onedrive.com,proxy
-DOMAIN-SUFFIX,liberty.edu,proxy
-DOMAIN-SUFFIX,webmail.liberty.edu,proxy
+DOMAIN-SUFFIX,login.microsoftonline.com,全球加速
+DOMAIN-SUFFIX,login.live.com,全球加速
+DOMAIN-SUFFIX,login.microsoft.com,全球加速
+DOMAIN-SUFFIX,microsoftonline.com,全球加速
+DOMAIN-SUFFIX,account.microsoft.com,全球加速
+DOMAIN-SUFFIX,account.live.com,全球加速
+DOMAIN-SUFFIX,outlook.office365.com,全球加速
+DOMAIN-SUFFIX,office.com,全球加速
+DOMAIN-SUFFIX,microsoft.com,全球加速
+DOMAIN-SUFFIX,windows.net,全球加速
+DOMAIN-SUFFIX,azure.com,全球加速
+DOMAIN-SUFFIX,office365.com,全球加速
+DOMAIN-SUFFIX,sharepoint.com,全球加速
+DOMAIN-SUFFIX,onedrive.com,全球加速
+DOMAIN-SUFFIX,liberty.edu,全球加速
+DOMAIN-SUFFIX,webmail.liberty.edu,全球加速
 
 # --- IP 段（微软 AS8075 主要段，走代理）---
-IP-CIDR,20.0.0.0/8,proxy,no-resolve
-IP-CIDR,40.0.0.0/8,proxy,no-resolve
-IP-CIDR,52.0.0.0/8,proxy,no-resolve
-IP-CIDR,13.0.0.0/8,proxy,no-resolve
-IP-CIDR,104.0.0.0/8,proxy,no-resolve
-IP-CIDR,4.144.0.0/12,proxy,no-resolve
-IP-CIDR,4.160.0.0/11,proxy,no-resolve
-IP-CIDR,4.192.0.0/12,proxy,no-resolve
-IP-CIDR,4.208.0.0/12,proxy,no-resolve
-IP-CIDR,4.224.0.0/12,proxy,no-resolve
-IP-CIDR,4.240.0.0/12,proxy,no-resolve
-IP-CIDR,131.0.0.0/8,proxy,no-resolve
-IP-CIDR,157.0.0.0/8,proxy,no-resolve
-IP-CIDR,64.4.0.0/18,proxy,no-resolve
+IP-CIDR,20.0.0.0/8,全球加速,no-resolve
+IP-CIDR,40.0.0.0/8,全球加速,no-resolve
+IP-CIDR,52.0.0.0/8,全球加速,no-resolve
+IP-CIDR,13.0.0.0/8,全球加速,no-resolve
+IP-CIDR,104.0.0.0/8,全球加速,no-resolve
+IP-CIDR,4.144.0.0/12,全球加速,no-resolve
+IP-CIDR,4.160.0.0/11,全球加速,no-resolve
+IP-CIDR,4.192.0.0/12,全球加速,no-resolve
+IP-CIDR,4.208.0.0/12,全球加速,no-resolve
+IP-CIDR,4.224.0.0/12,全球加速,no-resolve
+IP-CIDR,4.240.0.0/12,全球加速,no-resolve
+IP-CIDR,131.0.0.0/8,全球加速,no-resolve
+IP-CIDR,157.0.0.0/8,全球加速,no-resolve
+IP-CIDR,64.4.0.0/18,全球加速,no-resolve
