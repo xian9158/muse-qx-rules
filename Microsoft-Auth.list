@@ -19,6 +19,8 @@ DOMAIN-SUFFIX,azure.com,proxy
 DOMAIN-SUFFIX,office365.com,proxy
 DOMAIN-SUFFIX,sharepoint.com,proxy
 DOMAIN-SUFFIX,onedrive.com,proxy
+DOMAIN-SUFFIX,liberty.edu,proxy
+DOMAIN-SUFFIX,webmail.liberty.edu,proxy
 
 # --- IP 段（微软 AS8075 主要段，走代理）---
 IP-CIDR,20.0.0.0/8,proxy,no-resolve
