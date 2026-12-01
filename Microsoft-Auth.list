@@ -1,0 +1,37 @@
+# Microsoft Authenticator / 微软登录走代理（IP 分流）
+# QX 不能按 App 名分流，这里按微软登录用的域名和 IP 段走代理
+# 适用：Microsoft Authenticator、Liberty 大学 Microsoft 365 登录、Outlook
+# 策略组名按你自己的改：下面用的 proxy，请改成你的代理组名（如 Shawn、全球加速）
+# 放在 [filter_local] 里，或在 QX 里引用订阅
+
+# --- 域名（登录/验证，Authenticator 主要走这些）---
+DOMAIN-SUFFIX,login.microsoftonline.com,proxy
+DOMAIN-SUFFIX,login.live.com,proxy
+DOMAIN-SUFFIX,login.microsoft.com,proxy
+DOMAIN-SUFFIX,microsoftonline.com,proxy
+DOMAIN-SUFFIX,account.microsoft.com,proxy
+DOMAIN-SUFFIX,account.live.com,proxy
+DOMAIN-SUFFIX,outlook.office365.com,proxy
+DOMAIN-SUFFIX,office.com,proxy
+DOMAIN-SUFFIX,microsoft.com,proxy
+DOMAIN-SUFFIX,windows.net,proxy
+DOMAIN-SUFFIX,azure.com,proxy
+DOMAIN-SUFFIX,office365.com,proxy
+DOMAIN-SUFFIX,sharepoint.com,proxy
+DOMAIN-SUFFIX,onedrive.com,proxy
+
+# --- IP 段（微软 AS8075 主要段，走代理）---
+IP-CIDR,20.0.0.0/8,proxy,no-resolve
+IP-CIDR,40.0.0.0/8,proxy,no-resolve
+IP-CIDR,52.0.0.0/8,proxy,no-resolve
+IP-CIDR,13.0.0.0/8,proxy,no-resolve
+IP-CIDR,104.0.0.0/8,proxy,no-resolve
+IP-CIDR,4.144.0.0/12,proxy,no-resolve
+IP-CIDR,4.160.0.0/11,proxy,no-resolve
+IP-CIDR,4.192.0.0/12,proxy,no-resolve
+IP-CIDR,4.208.0.0/12,proxy,no-resolve
+IP-CIDR,4.224.0.0/12,proxy,no-resolve
+IP-CIDR,4.240.0.0/12,proxy,no-resolve
+IP-CIDR,131.0.0.0/8,proxy,no-resolve
+IP-CIDR,157.0.0.0/8,proxy,no-resolve
+IP-CIDR,64.4.0.0/18,proxy,no-resolve
